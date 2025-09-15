@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Creepster&display=swap');
+
+/* Estilo para el título principal (h1) */
+h1 {
+    font-family: 'Creepster', cursive;
+    color: #00b0c8; 
+    -webkit-text-stroke: 1px black; 
+    font-size: 3.5rem;
+}
+
+/* 3. Estilo para la tabla */
+#tablapersonajes {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra suave para darle profundidad */
+    border-collapse: separate; 
+    border-spacing: 0;
+    overflow: hidden; 
+    border-radius: 12px; 
+}
+
+/* Efecto Hover para las filas de la tabla */
+#cuerpo-tabla tr:hover {
+    background-color: #e2f3f5; 
+    cursor: pointer; 
+}
+
+/* Estilos para la ventana modal */
+.modal-content {
+    border: 2px solid #00b0c8;
+    border-radius: 15px; 
+}
+
+.modal-header {
+    background-color: #00b0c8; 
+    color: white; 
+}
