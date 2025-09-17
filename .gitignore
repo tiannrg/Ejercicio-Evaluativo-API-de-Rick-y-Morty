@@ -1,0 +1,19 @@
+# Dependencias
+node_modules/
+
+# Archivos de logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Archivos de entorno (con contraseñas y claves)
+.env
+.env.local
+
+# Carpetas de compilación/distribución
+dist/
+build/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
